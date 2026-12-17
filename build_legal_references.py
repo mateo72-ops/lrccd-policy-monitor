@@ -8,7 +8,7 @@ STATE_FILE = Path("policy_state.json")
 TEXT_DIR = Path("document_text")
 OUTPUT_FILE = Path("legal_references.csv")
 
-SECTION_NUMBER = r"\d{3,6}(?:\.\d+)?(?![\d.])"
+SECTION_NUMBER = r"\d{3,6}(?:\.\d+)?(?!\d|\.\d)"
 
 SECTION_RANGE = (
     rf"{SECTION_NUMBER}"
